@@ -1,0 +1,69 @@
+{
+  "title": "Obtenez votre devis personnalisé",
+  "seoTitle": "Devis personnalisé sous 48 h | Cabinet Gouthon",
+  "description": "Décrivez votre dossier au Cabinet Gouthon pour obtenir un devis personnalisé sous 48 h maximum, selon votre cas.",
+  "promise": "Obtenez en ligne votre devis personnalisé sous 48 h maximum selon votre cas",
+  "detail": "Décrivez votre dossier : le cabinet vous répond avec un devis adapté à votre cas, sous 48 h maximum.",
+  "intro": "Votre demande est transmise au cabinet, qui vous adresse un devis personnalisé.",
+  "formTitle": "Demande de devis",
+  "name": "Nom",
+  "email": "Courriel",
+  "phone": "Téléphone (facultatif)",
+  "topic": "Type de besoin",
+  "choose": "Sélectionnez un type de besoin",
+  "topics": [
+    {
+      "label": "Authentification des actes",
+      "id": "JhiSeLeyPnSm8Twym1Fpt"
+    },
+    {
+      "label": "Écritures et signatures",
+      "id": "2iAiehd7xzYxmn2Kzqegz"
+    },
+    {
+      "label": "Faux et intelligence artificielle",
+      "id": "9KSsYqaKNkoIw9vowNoHy"
+    },
+    {
+      "label": "Deepfakes et contrefaçons",
+      "id": "kN9dR67b4HVVl3NVyd_NO"
+    },
+    {
+      "label": "Traces numériques",
+      "id": "58SP1FE2K2AVfd4jOU2KV"
+    },
+    {
+      "label": "Documents, encres et cachets",
+      "id": "RyrgGQ2MOnqvBL569fYQn"
+    },
+    {
+      "label": "Autre",
+      "id": "O5s3D4Pbf6N2Ke87WvNd3"
+    }
+  ],
+  "message": "Description du dossier",
+  "consent": "J’accepte que le cabinet traite mes informations pour répondre à ma demande.",
+  "required": "Veuillez renseigner ce champ.",
+  "invalidEmail": "Veuillez saisir une adresse de courriel valide.",
+  "requiredConsent": "Veuillez accepter le traitement de votre demande.",
+  "submit": "Envoyer ma demande",
+  "sending": "Envoi en cours…",
+  "success": "Demande transmise. Le cabinet vous répondra sous 48 h maximum.",
+  "error": "L'envoi a échoué. Écrivez-nous à jgouthon@yahoo.fr.",
+  "fallback": "Écrire par courriel à jgouthon@yahoo.fr",
+  "stepsTitle": "Les étapes de votre demande",
+  "steps": [
+    {
+      "label": "Vous décrivez votre dossier.",
+      "id": "T8hAX7VnXJm1wmLW14jnr"
+    },
+    {
+      "label": "Le cabinet étudie votre demande.",
+      "id": "YLb6acnLdKHI55Saw-Ovl"
+    },
+    {
+      "label": "Vous recevez votre devis personnalisé sous 48 h maximum.",
+      "id": "s9IwmEuUGOx-hqmRwNUB1"
+    }
+  ]
+}

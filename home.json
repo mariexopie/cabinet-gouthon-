@@ -1,0 +1,144 @@
+{
+  "hero": {
+    "name": "CABINET GOUTHON",
+    "title": "EXPERTISES FORENSIQUES & INGÉNIERIE DE LA PREUVE  JUDICIAIRE",
+    "subtitle": "Intelligence documentaire et criminalistique appliquée : authentification matérielle et numérique des actes, détection des faux par intelligence artificielle générative, expertise des deepfakes et contrefaçons synthétiques, audit et criminalistique des traces numériques.",
+    "explore": "Découvrir nos expertises",
+    "alt": "Loupe au-dessus d’une signature annotée sur papier",
+    "quote": "Devis sous 48 h"
+  },
+  "slogan": {
+    "text": "Examiner les documents, éclairer les faits.",
+    "label": "Message du cabinet"
+  },
+  "intro": {
+    "number": "01",
+    "title": "UN JURISTE -CRIMINALISTE AU SERVICE DE LA PREUVE",
+    "body": "Jacques Philippe Gouthon est juriste-criminaliste, enseignant-chercheur en criminalistique et preuve légale, expert en documents et écritures près les cours et tribunaux et consultant senior en nanotechnologies et sciences forensiques. Il est représentant officiel et exclusif de Prooftag de France.",
+    "link": "Découvrir le cabinet"
+  },
+  "expertise": {
+    "number": "02",
+    "title": "NOS EXPERTISES",
+    "link": "Toutes les expertises",
+    "note": "Authentification des documents 24/7, avec un simple téléphone (Android, Mac…) à partir de n’importe quel point du globe",
+    "items": [
+      {
+        "title": "AUTHENTIFICATION DES ACTES",
+        "body": "Authentification matérielle et numérique des actes.",
+        "id": "KrZlNrPJwIgssvkSCIKbs"
+      },
+      {
+        "title": "FAUX ET INTELLIGENCE ARTIFICIELLES",
+        "body": "Détection des faux par intelligence artificielle générative.",
+        "id": "A59vtf6PdVnOP15yHu5DS"
+      },
+      {
+        "title": "DEEPFAKES ET CONTREFAÇONS",
+        "body": "Expertise des deepfakes et des contrefaçons synthétiques.",
+        "id": "E0WgM30YXGgmEGGxSIEsg"
+      },
+      {
+        "title": "TRACES NUMÉRIQUES",
+        "body": "Audit et criminalistique des traces numériques.",
+        "id": "20u8_9j00vpHIZe26lkVu"
+      },
+      {
+        "title": "ÉCRITURES ET SIGNATURES",
+        "body": "Analyse et comparaison : graphoscopie, graphocinétique et graphométrie.",
+        "id": "VJyy6r1ACaddYLyfy1zDi"
+      },
+      {
+        "title": "DOCUMENTS, ENCRES ET CACHETS",
+        "body": "Examen des documents, supports, encres, copies et cachets, et restauration de documents endommagés.",
+        "id": "Vz93F7XNin113Z1PfGbEL"
+      }
+    ]
+  },
+  "lab": {
+    "number": "03",
+    "title": "UN LABORATOIRE ÉQUIPÉ POUR L’EXAMEN FIN",
+    "body": "Stéréo-microscopes trinoculaires, acquisition CMOS 10 MP, comparateurs LFD-3000 et Zarbeco Miscope MP3, examens UV-IR et logiciels spécialisés.",
+    "link": "Nos méthodes",
+    "alt": "Examen de documents dans un contexte judiciaire, photographie illustrative"
+  },
+  "methods": {
+    "number": "04",
+    "title": "DES MÉTHODES RECONNUES, APPLIQUÉES AVEC MÉTHODE",
+    "body": "Notre pratique s’appuie sur des références et protocoles internationaux.",
+    "referencesTitle": "RÉFÉRENCES",
+    "supportTitle": "ACCOMPAGNEMENT",
+    "references": [
+      {
+        "label": "ENFSI",
+        "id": "MdQ5hSPoacBP7TzO7MrGf"
+      },
+      {
+        "label": "ASTM E2290",
+        "id": "phiO00UOCOdedfJYKX_ja"
+      },
+      {
+        "label": "ISO/IEC 17025",
+        "id": "GICAzCAFCzo_gGVS71xmh"
+      },
+      {
+        "label": "Méthode S.H.O.E.",
+        "id": "eHHSMDWWsIJThfHPcAbY6"
+      },
+      {
+        "label": "ENFSI-BMP-FHX",
+        "id": "B3-YRAGh-TC_WnqbBoqfd"
+      },
+      {
+        "label": "Modular Forensic Handwriting Examination Method",
+        "id": "LTQhSTLEoJ0Qsj3APvDMq"
+      },
+      {
+        "label": "ISO/IEC 19794",
+        "id": "uTvapNldjl8FNnnP2pQOv"
+      },
+      {
+        "label": "ANSI/NIST-ITL",
+        "id": "99JKJqx8j1FmRJt7rOe1Q"
+      }
+    ],
+    "support": [
+      {
+        "label": "Aide à la décision",
+        "id": "XGy4xoBo0r_GPsN9LNpDv"
+      },
+      {
+        "label": "Contre-expertise",
+        "id": "XvPVKyywcqJ7kgNP-1q8W"
+      },
+      {
+        "label": "Attribution",
+        "id": "M5vWw7zvscxVkEz9FLlO1"
+      },
+      {
+        "label": "Validation",
+        "id": "DXAkBzn5fA0orrKQEqfVk"
+      },
+      {
+        "label": "Légitimation",
+        "id": "JX6CIBUHgsKwPiKMvHKeo"
+      }
+    ]
+  },
+  "quote": {
+    "number": "05",
+    "title": "Devis",
+    "body": "OBTENEZ EN LIGNE VOTRE DEVIS PERSONALISÉ SOUS 48 H MAXIMUM SELON VOTRE CAS",
+    "detail": "Décrivez votre dossier : le cabinet vous répond avec un devis adapté à votre cas, sous 48 h maximum.",
+    "button": "Demander mon devis",
+    "methodsLink": "Demander un devis"
+  },
+  "contact": {
+    "number": "06",
+    "title": "PARLONS DE VOTRE DOSSIER",
+    "body": "Magistrats, avocats, entreprises, institutions et particuliers : décrivez-nous votre besoin.",
+    "link": "Nous contacter"
+  },
+  "seoTitle": "Cabinet Gouthon — Expertises forensiques et ingénierie de la preuve judiciaire",
+  "description": "Cabinet Gouthon : expertises forensiques et ingénierie de la preuve judiciaire, authentification des actes et détection des faux par IA à Cotonou."
+}

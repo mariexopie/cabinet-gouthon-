@@ -1,0 +1,97 @@
+{
+  "description": "Environnement, équipements et méthodes du laboratoire du Cabinet Gouthon à Cotonou : microscopes, comparateurs, examens UV-IR et protocoles de référence.",
+  "hero": {
+    "label": "MÉTHODES & LABORATOIRE",
+    "title": "L’ENVIRONNEMENT, LES ÉQUIPEMENTS ET LES MÉTHODES D’UN LABORATOIRE D’EXAMEN FIN",
+    "subtitle": "Du poste d'examen aux protocoles de référence : voici comment le Cabinet Gouthon prépare, observe, compare et documente les pièces qui lui sont confiées.",
+    "contact": "Prendre contact",
+    "equipment": "Voir l'équipement"
+  },
+  "environment": {
+    "title": "UN ENVIRONNEMENT PENSÉ POUR L’EXAMEN RIGOUREUX",
+    "body": "Chaque pièce est examinée dans un cadre de travail ordonné : manipulation soigneuse, éclairage maîtrisé, observation à grossissement variable et enregistrement des constatations. L'objectif est de rendre chaque étape explicable et reproductible.",
+    "items": [
+      {
+        "title": "RÉCEPTION ET IDENTIFICATION",
+        "body": "Chaque pièce est identifiée, décrite et enregistrée avant tout examen.",
+        "id": "y4KJsNpSTdDJLxBgqXNCg"
+      },
+      {
+        "title": "OBSERVATION MAÎTRISÉE",
+        "body": "Examen sous grossissement et sous différents éclairages, y compris UV-IR.",
+        "id": "92M4HE01LIaun2QKp21Ix"
+      },
+      {
+        "title": "TRAÇABILITÉ DES CONSTATATIONS",
+        "body": "Les observations sont documentées pour pouvoir être relues, discutées et contre-expertisées.",
+        "id": "wt3B0wp3xCfCHAcz-ALim"
+      }
+    ]
+  },
+  "equipment": {
+    "title": "ÉQUIPEMENTS D’OBSERVATION ET D’ACQUISITION",
+    "body": "Infrastructure décrite par le cabinet pour l'examen des écritures, documents, encres et supports.",
+    "items": [
+      {
+        "title": "STÉRÉO-MICROSCOPES TRINOCULAIRES",
+        "body": "AmScope, grossissement 4,5/270x, pour l'observation détaillée des traits, des supports et des superpositions.",
+        "id": "SjlsprxFj6m7JEpEaDS2A"
+      },
+      {
+        "title": "ACQUISITION CMOS 10 MP",
+        "body": "Capture d'images haute définition pour documenter et comparer les constatations.",
+        "id": "UN5Fdj32_fPOtGdDChonP"
+      },
+      {
+        "title": "COMPARATEURS LFD-3000 ET ZARBECO MISCOPE MP3",
+        "body": "Comparaison de pièces et examen de leurs caractéristiques.",
+        "id": "jr3vkm_uBID1SYscZcjcz"
+      },
+      {
+        "title": "EXAMENS UV-IR ET LOGICIELS SPÉCIALISÉS",
+        "body": "Observation sous rayonnements ultraviolet et infrarouge ; traitement et comparaison des images.",
+        "id": "XxtzKk7LfdR5sFYntLwKr"
+      }
+    ],
+    "note": "Illustration générée par IA : exemples d’instruments d’examen documentaire. Elle ne représente ni les locaux ni les équipements réels du cabinet.",
+    "illustrationAlt": "Dessin d’un microscope, d’une loupe et d’une lampe d’examen"
+  },
+  "protocols": {
+    "title": "PROTOCOLES ET RÉFÉRENCES DE TRAVAIL",
+    "body": "Notre pratique s'appuie sur des références et protocoles internationaux, appliqués à l'analyse et à la comparaison des écritures et des documents. Ils guident la méthode ; ils ne constituent pas, en eux-mêmes, une certification ou une accréditation du cabinet.",
+    "additions": [
+      {
+        "label": "Incitation",
+        "id": "d4X3JHd6LXet0K8KJWT_J"
+      },
+      {
+        "label": "Participation",
+        "id": "Ch65PbcguVQyN9kxeRTTj"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "QUELQUES MOTS DE L'EXPERT JUDICIAIRE",
+    "body": "Photographies d'illustration de la pratique professionnelle.",
+    "courtAlt": "Photographie d'illustration : groupe de personnes devant un bâtiment",
+    "courtCaption": "Photographie d'illustration.",
+    "lecternAlt": "Photographie d'illustration : personne devant un pupitre",
+    "lecternCaption": "Photographie d'illustration.",
+    "intro": "La profession d’expert judiciaire, adossée à l’ingénierie de la preuve légale et judiciaire, occupe aujourd’hui une place charnière dans l’édifice de l’État de droit : elle est le trait d’union indispensable entre la rigueur scientifique et la souveraineté de la décision de justice.",
+    "lead": "Trois enjeux majeurs structurent actuellement cette discipline :",
+    "digitalTitle": "LA SAUVEGARDE DE LA SOUVERRAINETÉ PROBATOIRE FACE À L’ÈRE NUMÉRIQUE ET À L’IA GÉNÉRATIVE:",
+    "digitalBody": "la sophistication des falsifications documentaires et des manipulations synthétiques (deepfakes) bouleverse la confiance accordée à l’écrit et à l’image.",
+    "digitalDetail": "L’ingénierie de la preuve ne se limite plus à la simple détection d’altérations matérielles ; elle impose désormais la mise en place de protocoles scientifiques éprouvés (analyses multispectrales, métrologie du signal numérique, traçabilité stricte de la chaîne de conservation) pour garantir l’intégrité et l’authenticité de la pièce à conviction.",
+    "independenceTitle": "L’INDÉPENDANCE TECHNIQUE ET LA PRIMAUTÉ DE LA RIGUEUR MÉTHODOLOGIQUE :",
+    "independenceBody": "auxiliaire de justice avant tout, l’expert ne juge pas; il éclaire le magistrat par des constatations objectives, reproductibles et opposables. Face aux pressions économiques ou institutionnelles, ainsi qu’aux risques de confusion avec des pratiques empiriques non validées, le respect de référentiels internationaux (tels que les normes ISO/IEC 17025 ou 27037) demeure le meilleur rempart de la crédibilité de son rapport et de l’autorité de la chose jugée.",
+    "securityTitle": "LA SÉCURISATION DE LA VIE ÉCONOMIQUE ET INSTITUTIONNELLE :",
+    "securityBody": "au-delà du prétoire, l’ingénierie de la preuve remplit une fonction préventive essentielle. En matière bancaire, foncière ou administrative, fiabiliser les titres et les actes dès leur émission — souvent par la combinaison de sécurités physiques et numériques infalsifiables — permet d’éradiquer le contentieux avant qu’il ne naisse et de consolider la sécurité juridique des transactions.",
+    "conclusion": "En définitive, si le juge demeure le maître du droit et l’ultime appréciateur des faits, l’expert judiciaire en ingénierie de la preuve est devenu le garant silencieux de la vérité matérielle, sans laquelle aucune justice équitable ne saurait prospérer."
+  },
+  "contact": {
+    "title": "PARLONS DE VOTRE DOSSIER",
+    "body": "Magistrats, avocats, entreprises, institutions et particuliers : décrivez-nous votre besoin.",
+    "button": "Nous contacter",
+    "expertise": "Voir nos expertises"
+  }
+}

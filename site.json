@@ -1,0 +1,45 @@
+{
+  "brand": "Cabinet Gouthon",
+  "motto": "SCIENCE - TECHNOLOGIE - LOYAUTÉ - JUSTICE",
+  "cta": "Prendre contact",
+  "nav": [
+    {
+      "label": "Expertises",
+      "href": "/expertises",
+      "id": "GeTIHCDyy7VESis2_l_9I"
+    },
+    {
+      "label": "Méthodes",
+      "href": "/methodes",
+      "id": "Qvs9CA59nnkA39f3XTA2m"
+    },
+    {
+      "label": "Devis",
+      "href": "/devis",
+      "id": "hVsQgf5CSfPo7W4z0FBTt"
+    },
+    {
+      "label": "Le cabinet",
+      "href": "/cabinet",
+      "id": "kcIXw2jW-oqqN-Tc0PVgj"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact",
+      "id": "aHrDJheHyEbAj_UD9OUu1"
+    }
+  ],
+  "addressBenin": "Bénin Lot N°722 lieudit Avotrou à Akpakpa, 03 BP 3573 Jéricho, Cotonou",
+  "phoneBenin": "(+229) 01 62 05 49 85",
+  "addressFrance": "35 boulevard de l'oise 9500 Cergy Pontoise, A 15, après le KFC, 1er rond-point à 150 mètres à gauche Résidence la Justice",
+  "phoneFrance": "+33172584717",
+  "email": "jgouthon@yahoo.fr",
+  "emailAlt": "patafsarl@gmail.com",
+  "website": "www.obac.bj",
+  "benin": "Bénin",
+  "france": "Bureau en France",
+  "footer": {
+    "legal": "IFU 120121505109 · RCCM RB/PNO/23/A 41728",
+    "rights": "CABINET GOUTHON . Tous droits réservés."
+  }
+}

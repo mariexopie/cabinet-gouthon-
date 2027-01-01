@@ -1,0 +1,369 @@
+{
+  "site": {
+    "brand": "Cabinet Gouthon",
+    "motto": "SCIENCE - TECHNOLOGIE - LOYAUTÉ - JUSTICE",
+    "cta": "Prendre contact",
+    "nav": [
+      {
+        "label": "Expertises",
+        "href": "/expertises",
+        "id": "GeTIHCDyy7VESis2_l_9I"
+      },
+      {
+        "label": "Méthodes",
+        "href": "/methodes",
+        "id": "Qvs9CA59nnkA39f3XTA2m"
+      },
+      {
+        "label": "Devis",
+        "href": "/devis",
+        "id": "hVsQgf5CSfPo7W4z0FBTt"
+      },
+      {
+        "label": "Le cabinet",
+        "href": "/cabinet",
+        "id": "kcIXw2jW-oqqN-Tc0PVgj"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact",
+        "id": "aHrDJheHyEbAj_UD9OUu1"
+      }
+    ],
+    "addressBenin": "Bénin Lot N°722 lieudit Avotrou à Akpakpa, 03 BP 3573 Jéricho, Cotonou",
+    "phoneBenin": "(+229) 01 62 05 49 85",
+    "addressFrance": "35 boulevard de l'oise 9500 Cergy Pontoise, A 15, après le KFC, 1er rond-point à 150 mètres à gauche Résidence la Justice",
+    "phoneFrance": "+33172584717",
+    "email": "jgouthon@yahoo.fr",
+    "emailAlt": "patafsarl@gmail.com",
+    "website": "www.obac.bj",
+    "benin": "Bénin",
+    "france": "Bureau en France",
+    "footer": {
+      "legal": "IFU 120121505109 · RCCM RB/PNO/23/A 41728",
+      "rights": "CABINET GOUTHON . Tous droits réservés."
+    }
+  },
+  "home": {
+    "hero": {
+      "name": "CABINET GOUTHON",
+      "title": "EXPERTISES FORENSIQUES & INGÉNIERIE DE LA PREUVE  JUDICIAIRE",
+      "subtitle": "Intelligence documentaire et criminalistique appliquée : authentification matérielle et numérique des actes, détection des faux par intelligence artificielle générative, expertise des deepfakes et contrefaçons synthétiques, audit et criminalistique des traces numériques.",
+      "explore": "Découvrir nos expertises",
+      "alt": "Loupe au-dessus d’une signature annotée sur papier",
+      "quote": "Devis sous 48 h"
+    },
+    "slogan": {
+      "text": "Examiner les documents, éclairer les faits.",
+      "label": "Message du cabinet"
+    },
+    "intro": {
+      "number": "01",
+      "title": "UN JURISTE -CRIMINALISTE AU SERVICE DE LA PREUVE",
+      "body": "Jacques Philippe Gouthon est juriste-criminaliste, enseignant-chercheur en criminalistique et preuve légale, expert en documents et écritures près les cours et tribunaux et consultant senior en nanotechnologies et sciences forensiques. Il est représentant officiel et exclusif de Prooftag de France.",
+      "link": "Découvrir le cabinet"
+    },
+    "expertise": {
+      "number": "02",
+      "title": "NOS EXPERTISES",
+      "link": "Toutes les expertises",
+      "note": "Authentification des documents 24/7, avec un simple téléphone (Android, Mac…) à partir de n’importe quel point du globe",
+      "items": [
+        {
+          "title": "AUTHENTIFICATION DES ACTES",
+          "body": "Authentification matérielle et numérique des actes.",
+          "id": "KrZlNrPJwIgssvkSCIKbs"
+        },
+        {
+          "title": "FAUX ET INTELLIGENCE ARTIFICIELLES",
+          "body": "Détection des faux par intelligence artificielle générative.",
+          "id": "A59vtf6PdVnOP15yHu5DS"
+        },
+        {
+          "title": "DEEPFAKES ET CONTREFAÇONS",
+          "body": "Expertise des deepfakes et des contrefaçons synthétiques.",
+          "id": "E0WgM30YXGgmEGGxSIEsg"
+        },
+        {
+          "title": "TRACES NUMÉRIQUES",
+          "body": "Audit et criminalistique des traces numériques.",
+          "id": "20u8_9j00vpHIZe26lkVu"
+        },
+        {
+          "title": "ÉCRITURES ET SIGNATURES",
+          "body": "Analyse et comparaison : graphoscopie, graphocinétique et graphométrie.",
+          "id": "VJyy6r1ACaddYLyfy1zDi"
+        },
+        {
+          "title": "DOCUMENTS, ENCRES ET CACHETS",
+          "body": "Examen des documents, supports, encres, copies et cachets, et restauration de documents endommagés.",
+          "id": "Vz93F7XNin113Z1PfGbEL"
+        }
+      ]
+    },
+    "lab": {
+      "number": "03",
+      "title": "UN LABORATOIRE ÉQUIPÉ POUR L’EXAMEN FIN",
+      "body": "Stéréo-microscopes trinoculaires, acquisition CMOS 10 MP, comparateurs LFD-3000 et Zarbeco Miscope MP3, examens UV-IR et logiciels spécialisés.",
+      "link": "Nos méthodes",
+      "alt": "Examen de documents dans un contexte judiciaire, photographie illustrative"
+    },
+    "methods": {
+      "number": "04",
+      "title": "DES MÉTHODES RECONNUES, APPLIQUÉES AVEC MÉTHODE",
+      "body": "Notre pratique s’appuie sur des références et protocoles internationaux.",
+      "referencesTitle": "RÉFÉRENCES",
+      "supportTitle": "ACCOMPAGNEMENT",
+      "references": [
+        {
+          "label": "ENFSI",
+          "id": "MdQ5hSPoacBP7TzO7MrGf"
+        },
+        {
+          "label": "ASTM E2290",
+          "id": "phiO00UOCOdedfJYKX_ja"
+        },
+        {
+          "label": "ISO/IEC 17025",
+          "id": "GICAzCAFCzo_gGVS71xmh"
+        },
+        {
+          "label": "Méthode S.H.O.E.",
+          "id": "eHHSMDWWsIJThfHPcAbY6"
+        },
+        {
+          "label": "ENFSI-BMP-FHX",
+          "id": "B3-YRAGh-TC_WnqbBoqfd"
+        },
+        {
+          "label": "Modular Forensic Handwriting Examination Method",
+          "id": "LTQhSTLEoJ0Qsj3APvDMq"
+        },
+        {
+          "label": "ISO/IEC 19794",
+          "id": "uTvapNldjl8FNnnP2pQOv"
+        },
+        {
+          "label": "ANSI/NIST-ITL",
+          "id": "99JKJqx8j1FmRJt7rOe1Q"
+        }
+      ],
+      "support": [
+        {
+          "label": "Aide à la décision",
+          "id": "XGy4xoBo0r_GPsN9LNpDv"
+        },
+        {
+          "label": "Contre-expertise",
+          "id": "XvPVKyywcqJ7kgNP-1q8W"
+        },
+        {
+          "label": "Attribution",
+          "id": "M5vWw7zvscxVkEz9FLlO1"
+        },
+        {
+          "label": "Validation",
+          "id": "DXAkBzn5fA0orrKQEqfVk"
+        },
+        {
+          "label": "Légitimation",
+          "id": "JX6CIBUHgsKwPiKMvHKeo"
+        }
+      ]
+    },
+    "quote": {
+      "number": "05",
+      "title": "Devis",
+      "body": "OBTENEZ EN LIGNE VOTRE DEVIS PERSONALISÉ SOUS 48 H MAXIMUM SELON VOTRE CAS",
+      "detail": "Décrivez votre dossier : le cabinet vous répond avec un devis adapté à votre cas, sous 48 h maximum.",
+      "button": "Demander mon devis",
+      "methodsLink": "Demander un devis"
+    },
+    "contact": {
+      "number": "06",
+      "title": "PARLONS DE VOTRE DOSSIER",
+      "body": "Magistrats, avocats, entreprises, institutions et particuliers : décrivez-nous votre besoin.",
+      "link": "Nous contacter"
+    },
+    "seoTitle": "Cabinet Gouthon — Expertises forensiques et ingénierie de la preuve judiciaire",
+    "description": "Cabinet Gouthon : expertises forensiques et ingénierie de la preuve judiciaire, authentification des actes et détection des faux par IA à Cotonou."
+  },
+  "methods": {
+    "description": "Environnement, équipements et méthodes du laboratoire du Cabinet Gouthon à Cotonou : microscopes, comparateurs, examens UV-IR et protocoles de référence.",
+    "hero": {
+      "label": "MÉTHODES & LABORATOIRE",
+      "title": "L’ENVIRONNEMENT, LES ÉQUIPEMENTS ET LES MÉTHODES D’UN LABORATOIRE D’EXAMEN FIN",
+      "subtitle": "Du poste d'examen aux protocoles de référence : voici comment le Cabinet Gouthon prépare, observe, compare et documente les pièces qui lui sont confiées.",
+      "contact": "Prendre contact",
+      "equipment": "Voir l'équipement"
+    },
+    "environment": {
+      "title": "UN ENVIRONNEMENT PENSÉ POUR L’EXAMEN RIGOUREUX",
+      "body": "Chaque pièce est examinée dans un cadre de travail ordonné : manipulation soigneuse, éclairage maîtrisé, observation à grossissement variable et enregistrement des constatations. L'objectif est de rendre chaque étape explicable et reproductible.",
+      "items": [
+        {
+          "title": "RÉCEPTION ET IDENTIFICATION",
+          "body": "Chaque pièce est identifiée, décrite et enregistrée avant tout examen.",
+          "id": "y4KJsNpSTdDJLxBgqXNCg"
+        },
+        {
+          "title": "OBSERVATION MAÎTRISÉE",
+          "body": "Examen sous grossissement et sous différents éclairages, y compris UV-IR.",
+          "id": "92M4HE01LIaun2QKp21Ix"
+        },
+        {
+          "title": "TRAÇABILITÉ DES CONSTATATIONS",
+          "body": "Les observations sont documentées pour pouvoir être relues, discutées et contre-expertisées.",
+          "id": "wt3B0wp3xCfCHAcz-ALim"
+        }
+      ]
+    },
+    "equipment": {
+      "title": "ÉQUIPEMENTS D’OBSERVATION ET D’ACQUISITION",
+      "body": "Infrastructure décrite par le cabinet pour l'examen des écritures, documents, encres et supports.",
+      "items": [
+        {
+          "title": "STÉRÉO-MICROSCOPES TRINOCULAIRES",
+          "body": "AmScope, grossissement 4,5/270x, pour l'observation détaillée des traits, des supports et des superpositions.",
+          "id": "SjlsprxFj6m7JEpEaDS2A"
+        },
+        {
+          "title": "ACQUISITION CMOS 10 MP",
+          "body": "Capture d'images haute définition pour documenter et comparer les constatations.",
+          "id": "UN5Fdj32_fPOtGdDChonP"
+        },
+        {
+          "title": "COMPARATEURS LFD-3000 ET ZARBECO MISCOPE MP3",
+          "body": "Comparaison de pièces et examen de leurs caractéristiques.",
+          "id": "jr3vkm_uBID1SYscZcjcz"
+        },
+        {
+          "title": "EXAMENS UV-IR ET LOGICIELS SPÉCIALISÉS",
+          "body": "Observation sous rayonnements ultraviolet et infrarouge ; traitement et comparaison des images.",
+          "id": "XxtzKk7LfdR5sFYntLwKr"
+        }
+      ],
+      "note": "Illustration générée par IA : exemples d’instruments d’examen documentaire. Elle ne représente ni les locaux ni les équipements réels du cabinet.",
+      "illustrationAlt": "Dessin d’un microscope, d’une loupe et d’une lampe d’examen"
+    },
+    "protocols": {
+      "title": "PROTOCOLES ET RÉFÉRENCES DE TRAVAIL",
+      "body": "Notre pratique s'appuie sur des références et protocoles internationaux, appliqués à l'analyse et à la comparaison des écritures et des documents. Ils guident la méthode ; ils ne constituent pas, en eux-mêmes, une certification ou une accréditation du cabinet.",
+      "additions": [
+        {
+          "label": "Incitation",
+          "id": "d4X3JHd6LXet0K8KJWT_J"
+        },
+        {
+          "label": "Participation",
+          "id": "Ch65PbcguVQyN9kxeRTTj"
+        }
+      ]
+    },
+    "gallery": {
+      "title": "QUELQUES MOTS DE L'EXPERT JUDICIAIRE",
+      "body": "Photographies d'illustration de la pratique professionnelle.",
+      "courtAlt": "Photographie d'illustration : groupe de personnes devant un bâtiment",
+      "courtCaption": "Photographie d'illustration.",
+      "lecternAlt": "Photographie d'illustration : personne devant un pupitre",
+      "lecternCaption": "Photographie d'illustration.",
+      "intro": "La profession d’expert judiciaire, adossée à l’ingénierie de la preuve légale et judiciaire, occupe aujourd’hui une place charnière dans l’édifice de l’État de droit : elle est le trait d’union indispensable entre la rigueur scientifique et la souveraineté de la décision de justice.",
+      "lead": "Trois enjeux majeurs structurent actuellement cette discipline :",
+      "digitalTitle": "LA SAUVEGARDE DE LA SOUVERRAINETÉ PROBATOIRE FACE À L’ÈRE NUMÉRIQUE ET À L’IA GÉNÉRATIVE:",
+      "digitalBody": "la sophistication des falsifications documentaires et des manipulations synthétiques (deepfakes) bouleverse la confiance accordée à l’écrit et à l’image.",
+      "digitalDetail": "L’ingénierie de la preuve ne se limite plus à la simple détection d’altérations matérielles ; elle impose désormais la mise en place de protocoles scientifiques éprouvés (analyses multispectrales, métrologie du signal numérique, traçabilité stricte de la chaîne de conservation) pour garantir l’intégrité et l’authenticité de la pièce à conviction.",
+      "independenceTitle": "L’INDÉPENDANCE TECHNIQUE ET LA PRIMAUTÉ DE LA RIGUEUR MÉTHODOLOGIQUE :",
+      "independenceBody": "auxiliaire de justice avant tout, l’expert ne juge pas; il éclaire le magistrat par des constatations objectives, reproductibles et opposables. Face aux pressions économiques ou institutionnelles, ainsi qu’aux risques de confusion avec des pratiques empiriques non validées, le respect de référentiels internationaux (tels que les normes ISO/IEC 17025 ou 27037) demeure le meilleur rempart de la crédibilité de son rapport et de l’autorité de la chose jugée.",
+      "securityTitle": "LA SÉCURISATION DE LA VIE ÉCONOMIQUE ET INSTITUTIONNELLE :",
+      "securityBody": "au-delà du prétoire, l’ingénierie de la preuve remplit une fonction préventive essentielle. En matière bancaire, foncière ou administrative, fiabiliser les titres et les actes dès leur émission — souvent par la combinaison de sécurités physiques et numériques infalsifiables — permet d’éradiquer le contentieux avant qu’il ne naisse et de consolider la sécurité juridique des transactions.",
+      "conclusion": "En définitive, si le juge demeure le maître du droit et l’ultime appréciateur des faits, l’expert judiciaire en ingénierie de la preuve est devenu le garant silencieux de la vérité matérielle, sans laquelle aucune justice équitable ne saurait prospérer."
+    },
+    "contact": {
+      "title": "PARLONS DE VOTRE DOSSIER",
+      "body": "Magistrats, avocats, entreprises, institutions et particuliers : décrivez-nous votre besoin.",
+      "button": "Nous contacter",
+      "expertise": "Voir nos expertises"
+    }
+  },
+  "devis": {
+    "title": "Obtenez votre devis personnalisé",
+    "seoTitle": "Devis personnalisé sous 48 h | Cabinet Gouthon",
+    "description": "Décrivez votre dossier au Cabinet Gouthon pour obtenir un devis personnalisé sous 48 h maximum, selon votre cas.",
+    "promise": "Obtenez en ligne votre devis personnalisé sous 48 h maximum selon votre cas",
+    "detail": "Décrivez votre dossier : le cabinet vous répond avec un devis adapté à votre cas, sous 48 h maximum.",
+    "intro": "Votre demande est transmise au cabinet, qui vous adresse un devis personnalisé.",
+    "formTitle": "Demande de devis",
+    "name": "Nom",
+    "email": "Courriel",
+    "phone": "Téléphone (facultatif)",
+    "topic": "Type de besoin",
+    "choose": "Sélectionnez un type de besoin",
+    "topics": [
+      {
+        "label": "Authentification des actes",
+        "id": "JhiSeLeyPnSm8Twym1Fpt"
+      },
+      {
+        "label": "Écritures et signatures",
+        "id": "2iAiehd7xzYxmn2Kzqegz"
+      },
+      {
+        "label": "Faux et intelligence artificielle",
+        "id": "9KSsYqaKNkoIw9vowNoHy"
+      },
+      {
+        "label": "Deepfakes et contrefaçons",
+        "id": "kN9dR67b4HVVl3NVyd_NO"
+      },
+      {
+        "label": "Traces numériques",
+        "id": "58SP1FE2K2AVfd4jOU2KV"
+      },
+      {
+        "label": "Documents, encres et cachets",
+        "id": "RyrgGQ2MOnqvBL569fYQn"
+      },
+      {
+        "label": "Autre",
+        "id": "O5s3D4Pbf6N2Ke87WvNd3"
+      }
+    ],
+    "message": "Description du dossier",
+    "consent": "J’accepte que le cabinet traite mes informations pour répondre à ma demande.",
+    "required": "Veuillez renseigner ce champ.",
+    "invalidEmail": "Veuillez saisir une adresse de courriel valide.",
+    "requiredConsent": "Veuillez accepter le traitement de votre demande.",
+    "submit": "Envoyer ma demande",
+    "sending": "Envoi en cours…",
+    "success": "Demande transmise. Le cabinet vous répondra sous 48 h maximum.",
+    "error": "L'envoi a échoué. Écrivez-nous à jgouthon@yahoo.fr.",
+    "fallback": "Écrire par courriel à jgouthon@yahoo.fr",
+    "stepsTitle": "Les étapes de votre demande",
+    "steps": [
+      {
+        "label": "Vous décrivez votre dossier.",
+        "id": "T8hAX7VnXJm1wmLW14jnr"
+      },
+      {
+        "label": "Le cabinet étudie votre demande.",
+        "id": "YLb6acnLdKHI55Saw-Ovl"
+      },
+      {
+        "label": "Vous recevez votre devis personnalisé sous 48 h maximum.",
+        "id": "s9IwmEuUGOx-hqmRwNUB1"
+      }
+    ]
+  },
+  "assets": {
+    "logo": "assets/media/logo-primary-e93b3f49.png",
+    "hero": "assets/images/illustration-ditoriale-scientifique-clai-IhuQu-.png",
+    "methods": [
+      "assets/media/pages-methodes-expert-audience-5629ca6b.jpg",
+      "assets/media/pages-methodes-expert-pupitre-d9be0f6d.jpg",
+      "assets/media/pages-methodes-expert-reunion-6a99e42b.jpg",
+      "assets/media/pages-methodes-galerie-pupitre-80720ffe.jpg",
+      "assets/media/pages-methodes-expert-laboratoire-a2366728.jpg",
+      "assets/media/pages-methodes-galerie-palais-justice-3b5adea3.png"
+    ]
+  }
+}
